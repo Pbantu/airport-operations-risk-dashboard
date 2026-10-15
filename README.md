@@ -27,7 +27,7 @@ This dashboard represents one of the 12 operational domains in a full Airport Ri
 The other modules in development : 
 
 - PIDS + Access Control Anomaly Detector (Physical Security Domain)
-- ICCC Cybersecurity Threat Mode; (Cyber-Physical Convergence)
+- ICCC Cybersecurity Threat Mode:(Cyber-Physical Convergence)
 
 ## Tools Used 
 
