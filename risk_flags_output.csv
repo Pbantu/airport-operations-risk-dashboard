@@ -1,0 +1,120 @@
+Flag,Severity,Airport,Airline,Detail
+SECURITY DELAY SPIKE,HIGH,SFO,AA,Security Delay of 83.0 minutes
+SECURITY DELAY SPIKE,HIGH,EWR,NK,Security Delay of 63.0 minutes
+SECURITY DELAY SPIKE,HIGH,TPA,AS,Security Delay of 99.0 minutes
+SECURITY DELAY SPIKE,HIGH,FLL,B6,Security Delay of 62.0 minutes
+SECURITY DELAY SPIKE,HIGH,LAS,HA,Security Delay of 62.0 minutes
+SECURITY DELAY SPIKE,HIGH,LGA,DL,Security Delay of 104.0 minutes
+SECURITY DELAY SPIKE,HIGH,ALB,OO,Security Delay of 132.0 minutes
+SECURITY DELAY SPIKE,HIGH,ASE,OO,Security Delay of 197.0 minutes
+SECURITY DELAY SPIKE,HIGH,ATL,OO,Security Delay of 87.0 minutes
+SECURITY DELAY SPIKE,HIGH,ATL,OO,Security Delay of 192.0 minutes
+SECURITY DELAY SPIKE,HIGH,BOI,OO,Security Delay of 100.0 minutes
+SECURITY DELAY SPIKE,HIGH,BOS,OO,Security Delay of 86.0 minutes
+SECURITY DELAY SPIKE,HIGH,DTW,OO,Security Delay of 72.0 minutes
+SECURITY DELAY SPIKE,HIGH,DTW,OO,Security Delay of 155.0 minutes
+SECURITY DELAY SPIKE,HIGH,DTW,OO,Security Delay of 71.0 minutes
+SECURITY DELAY SPIKE,HIGH,DTW,OO,Security Delay of 106.0 minutes
+SECURITY DELAY SPIKE,HIGH,DTW,OO,Security Delay of 99.0 minutes
+SECURITY DELAY SPIKE,HIGH,ESC,OO,Security Delay of 100.0 minutes
+SECURITY DELAY SPIKE,HIGH,IMT,OO,Security Delay of 106.0 minutes
+SECURITY DELAY SPIKE,HIGH,MKE,OO,Security Delay of 66.0 minutes
+SECURITY DELAY SPIKE,HIGH,MSP,OO,Security Delay of 68.0 minutes
+SECURITY DELAY SPIKE,HIGH,OMA,OO,Security Delay of 83.0 minutes
+SECURITY DELAY SPIKE,HIGH,OMA,OO,Security Delay of 98.0 minutes
+SECURITY DELAY SPIKE,HIGH,ORD,OO,Security Delay of 105.0 minutes
+SECURITY DELAY SPIKE,HIGH,SEA,OO,Security Delay of 67.0 minutes
+SECURITY DELAY SPIKE,HIGH,SYR,OO,Security Delay of 79.0 minutes
+SECURITY DELAY SPIKE,HIGH,TVC,OO,Security Delay of 68.0 minutes
+SECURITY DELAY SPIKE,HIGH,BWI,WN,Security Delay of 234.0 minutes
+SECURITY DELAY SPIKE,HIGH,SLC,WN,Security Delay of 105.0 minutes
+SECURITY DELAY SPIKE,HIGH,EWR,AA,Security Delay of 70.0 minutes
+SECURITY DELAY SPIKE,HIGH,EWR,AA,Security Delay of 121.0 minutes
+SECURITY DELAY SPIKE,HIGH,EWR,AA,Security Delay of 87.0 minutes
+SECURITY DELAY SPIKE,HIGH,ORD,NK,Security Delay of 77.0 minutes
+SECURITY DELAY SPIKE,HIGH,OKC,MQ,Security Delay of 95.0 minutes
+SECURITY DELAY SPIKE,HIGH,ASE,OO,Security Delay of 99.0 minutes
+SECURITY DELAY SPIKE,HIGH,FLL,NK,Security Delay of 64.0 minutes
+SECURITY DELAY SPIKE,HIGH,LAX,AS,Security Delay of 139.0 minutes
+SECURITY DELAY SPIKE,HIGH,MSP,OO,Security Delay of 72.0 minutes
+SECURITY DELAY SPIKE,HIGH,DFW,AA,Security Delay of 67.0 minutes
+SECURITY DELAY SPIKE,HIGH,SEA,OO,Security Delay of 76.0 minutes
+SECURITY DELAY SPIKE,HIGH,PBI,B6,Security Delay of 122.0 minutes
+SECURITY DELAY SPIKE,HIGH,PBI,B6,Security Delay of 74.0 minutes
+SECURITY DELAY SPIKE,HIGH,PBI,B6,Security Delay of 189.0 minutes
+SECURITY DELAY SPIKE,HIGH,PBI,B6,Security Delay of 132.0 minutes
+SECURITY DELAY SPIKE,HIGH,PBI,B6,Security Delay of 168.0 minutes
+SECURITY DELAY SPIKE,HIGH,DFW,AA,Security Delay of 107.0 minutes
+SECURITY DELAY SPIKE,HIGH,FLL,B6,Security Delay of 81.0 minutes
+SECURITY DELAY SPIKE,HIGH,MIA,AA,Security Delay of 86.0 minutes
+SECURITY DELAY SPIKE,HIGH,MIA,AA,Security Delay of 82.0 minutes
+SECURITY DELAY SPIKE,HIGH,MIA,AA,Security Delay of 63.0 minutes
+SECURITY DELAY SPIKE,HIGH,MIA,AA,Security Delay of 66.0 minutes
+SECURITY DELAY SPIKE,HIGH,MIA,AA,Security Delay of 168.0 minutes
+SECURITY DELAY SPIKE,HIGH,MIA,AA,Security Delay of 82.0 minutes
+SECURITY DELAY SPIKE,HIGH,MIA,AA,Security Delay of 86.0 minutes
+SECURITY DELAY SPIKE,HIGH,LAX,AA,Security Delay of 87.0 minutes
+CHRONIC DELAY AIRPORT,MEDIUM,OTH,ALL,Average departure delay of 51.3 minutes
+CHRONIC DELAY AIRPORT,MEDIUM,PLN,ALL,Average departure delay of 60.7 minutes
+CHRONIC DELAY AIRPORT,MEDIUM,RIW,ALL,Average departure delay of 66.0 minutes
+HIGH CANCELLATION RATE,HIGH,ACT,All,Cancellation rate of 5.2%
+HIGH CANCELLATION RATE,HIGH,ADK,All,Cancellation rate of 25.0%
+HIGH CANCELLATION RATE,HIGH,ADQ,All,Cancellation rate of 8.0%
+HIGH CANCELLATION RATE,HIGH,AEX,All,Cancellation rate of 5.3%
+HIGH CANCELLATION RATE,HIGH,ALO,All,Cancellation rate of 7.5%
+HIGH CANCELLATION RATE,HIGH,AMA,All,Cancellation rate of 5.4%
+HIGH CANCELLATION RATE,HIGH,APN,All,Cancellation rate of 7.7%
+HIGH CANCELLATION RATE,HIGH,ASE,All,Cancellation rate of 16.8%
+HIGH CANCELLATION RATE,HIGH,BFF,All,Cancellation rate of 9.6%
+HIGH CANCELLATION RATE,HIGH,BGR,All,Cancellation rate of 10.2%
+HIGH CANCELLATION RATE,HIGH,BIH,All,Cancellation rate of 5.9%
+HIGH CANCELLATION RATE,HIGH,BPT,All,Cancellation rate of 6.6%
+HIGH CANCELLATION RATE,HIGH,BRD,All,Cancellation rate of 5.8%
+HIGH CANCELLATION RATE,HIGH,BRW,All,Cancellation rate of 10.0%
+HIGH CANCELLATION RATE,HIGH,BUR,All,Cancellation rate of 5.2%
+HIGH CANCELLATION RATE,HIGH,CLL,All,Cancellation rate of 6.7%
+HIGH CANCELLATION RATE,HIGH,CMI,All,Cancellation rate of 5.9%
+HIGH CANCELLATION RATE,HIGH,CMX,All,Cancellation rate of 14.8%
+HIGH CANCELLATION RATE,HIGH,CNY,All,Cancellation rate of 15.6%
+HIGH CANCELLATION RATE,HIGH,COD,All,Cancellation rate of 33.3%
+HIGH CANCELLATION RATE,HIGH,CPR,All,Cancellation rate of 8.8%
+HIGH CANCELLATION RATE,HIGH,CYS,All,Cancellation rate of 13.1%
+HIGH CANCELLATION RATE,HIGH,DAL,All,Cancellation rate of 5.2%
+HIGH CANCELLATION RATE,HIGH,DDC,All,Cancellation rate of 11.5%
+HIGH CANCELLATION RATE,HIGH,DIK,All,Cancellation rate of 9.4%
+HIGH CANCELLATION RATE,HIGH,DVL,All,Cancellation rate of 17.9%
+HIGH CANCELLATION RATE,HIGH,FLG,All,Cancellation rate of 9.1%
+HIGH CANCELLATION RATE,HIGH,GCC,All,Cancellation rate of 5.8%
+HIGH CANCELLATION RATE,HIGH,GCK,All,Cancellation rate of 6.7%
+HIGH CANCELLATION RATE,HIGH,GRK,All,Cancellation rate of 7.0%
+HIGH CANCELLATION RATE,HIGH,GUC,All,Cancellation rate of 10.6%
+HIGH CANCELLATION RATE,HIGH,HDN,All,Cancellation rate of 6.2%
+HIGH CANCELLATION RATE,HIGH,HYS,All,Cancellation rate of 6.5%
+HIGH CANCELLATION RATE,HIGH,IMT,All,Cancellation rate of 6.6%
+HIGH CANCELLATION RATE,HIGH,JMS,All,Cancellation rate of 12.5%
+HIGH CANCELLATION RATE,HIGH,JST,All,Cancellation rate of 6.6%
+HIGH CANCELLATION RATE,HIGH,LAR,All,Cancellation rate of 7.5%
+HIGH CANCELLATION RATE,HIGH,LAW,All,Cancellation rate of 7.4%
+HIGH CANCELLATION RATE,HIGH,LBF,All,Cancellation rate of 16.9%
+HIGH CANCELLATION RATE,HIGH,LBL,All,Cancellation rate of 9.6%
+HIGH CANCELLATION RATE,HIGH,LCH,All,Cancellation rate of 5.5%
+HIGH CANCELLATION RATE,HIGH,MCW,All,Cancellation rate of 5.8%
+HIGH CANCELLATION RATE,HIGH,MGM,All,Cancellation rate of 6.0%
+HIGH CANCELLATION RATE,HIGH,MQT,All,Cancellation rate of 8.5%
+HIGH CANCELLATION RATE,HIGH,OTH,All,Cancellation rate of 5.6%
+HIGH CANCELLATION RATE,HIGH,PLN,All,Cancellation rate of 5.8%
+HIGH CANCELLATION RATE,HIGH,PSG,All,Cancellation rate of 11.7%
+HIGH CANCELLATION RATE,HIGH,PUB,All,Cancellation rate of 7.4%
+HIGH CANCELLATION RATE,HIGH,PVU,All,Cancellation rate of 10.7%
+HIGH CANCELLATION RATE,HIGH,RKS,All,Cancellation rate of 6.5%
+HIGH CANCELLATION RATE,HIGH,RST,All,Cancellation rate of 6.1%
+HIGH CANCELLATION RATE,HIGH,SBA,All,Cancellation rate of 6.7%
+HIGH CANCELLATION RATE,HIGH,SJT,All,Cancellation rate of 5.6%
+HIGH CANCELLATION RATE,HIGH,SLN,All,Cancellation rate of 6.5%
+HIGH CANCELLATION RATE,HIGH,SPS,All,Cancellation rate of 9.8%
+HIGH CANCELLATION RATE,HIGH,SUN,All,Cancellation rate of 7.1%
+HIGH CANCELLATION RATE,HIGH,SWF,All,Cancellation rate of 5.4%
+HIGH CANCELLATION RATE,HIGH,TTN,All,Cancellation rate of 7.0%
+HIGH CANCELLATION RATE,HIGH,TYR,All,Cancellation rate of 5.6%
+HIGH CANCELLATION RATE,HIGH,VEL,All,Cancellation rate of 19.6%
+HIGH CANCELLATION RATE,HIGH,XWA,All,Cancellation rate of 15.9%

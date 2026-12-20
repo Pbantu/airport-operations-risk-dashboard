@@ -84,3 +84,5 @@ for severity in ['CRITICAL', 'HIGH', 'MEDIUM']:
             print(f"  [{flag['Flag']}] {flag['Airport']} | {flag['Detail']}")
 
 print("\nEnd of risk report.")
+flags_df.to_csv('risk_flags_output.csv', index=False)
+print("Saved risk_flags_output.csv")
